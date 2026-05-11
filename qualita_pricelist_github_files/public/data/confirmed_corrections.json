@@ -1,0 +1,44 @@
+{
+  "confirmed_corrections": [
+    {
+      "topic": "Ruben/Verona DDP Tibro label",
+      "instruction": "Treat DDP Tibro as a source text error only. It does not affect prices and should not block use in the BeNeLux configurator."
+    },
+    {
+      "topic": "Korgen filler extra currency",
+      "instruction": "Treat Korgen filler extra marked +£100 as EUR 100."
+    },
+    {
+      "topic": "Boston/Denver steel finish pricing",
+      "instruction": "Anthracite and industrial steel have the same price. The UI may show them as separate options mapped to the same underlying price row."
+    },
+    {
+      "topic": "V1 product scope",
+      "instruction": "Focus on dining table tops/dining tables and extension leaves. Coffee tables and benches are out of scope for the configurator V1."
+    },
+    {
+      "topic": "Fargo standard filler pricing",
+      "instruction": "Open knots & cracks, light brown filler, dark brown filler and black filler do not affect price. Metal and Crystal are extra charge: +€105 for full table tops and +€32 per extension leaf."
+    },
+    {
+      "topic": "Fargo extension leaves",
+      "instruction": "A Fargo dining table can have one or two extension leaves. Leaf width must match table width. Widths 90/100/110/120 are generally supported, but 50x120 is unavailable. Tables shorter than 200cm use 50cm leaves only."
+    },
+    {
+      "topic": "Fargo leg compatibility",
+      "instruction": "All Fargo dining table legs are available for every Fargo dining table size. No restrictions up to 280cm. Very long tables over 280cm/300cm+ are in separate tabs and should be included as a separate long-table category."
+    },
+    {
+      "topic": "Fargo edge compatibility",
+      "instruction": "All Fargo edges are available on all Fargo table sizes and with extension leaves."
+    },
+    {
+      "topic": "Fargo Express",
+      "instruction": "Fargo Express is different from standard Fargo. It is a simplified offer with popular options pre-paired with leg options. Do not allow different standard Fargo legs in Express."
+    },
+    {
+      "topic": "Fargo finish surcharges",
+      "instruction": "Ash is available in the Fargo ASH table-top tab. Walnut is priced as separate table-top rows. Clear lacquer adds +10%; black matt stained/lacquered oak adds +15%. These surcharges apply to the table top only, not legs."
+    }
+  ]
+}
