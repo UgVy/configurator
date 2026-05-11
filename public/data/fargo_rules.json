@@ -1,0 +1,64 @@
+{
+  "scope": "V1 focuses on dining table tops, dining tables, extension leaves and dining-table legs only. Coffee tables and benches are out of scope.",
+  "standard_fargo": {
+    "pricing_model": "modular_top_plus_legs",
+    "formula": "table_top_price + dining_table_leg_price + selected_extension_leaf_prices + selected_filler_extras + finish_surcharge_on_table_top_only",
+    "fillers_included_no_price_impact": [
+      "Open knots & cracks",
+      "Light brown filler",
+      "Dark brown filler",
+      "Black filler"
+    ],
+    "fillers_extra_charge": {
+      "Metal": {
+        "full_table_top_eur": 105,
+        "extension_leaf_eur": 32
+      },
+      "Crystal": {
+        "full_table_top_eur": 105,
+        "extension_leaf_eur": 32
+      }
+    },
+    "extension_rules": {
+      "can_choose": "one leaf or two leaves",
+      "leaf_width_must_match_table_width": true,
+      "available_widths_cm": [
+        90,
+        100,
+        110,
+        120
+      ],
+      "unavailable_leaf_sizes": [
+        "50 x 120"
+      ],
+      "tables_shorter_than_200cm": "50cm leaves only",
+      "tables_200cm_or_longer": "50cm or 60cm leaves where source data has matching leaf width; 50x120 unavailable"
+    },
+    "leg_rules": {
+      "all_fargo_dining_table_legs_available_for_all_fargo_dining_table_sizes": true,
+      "wood_and_metal_legs_available_for_all_fargo_dining_table_sizes": true,
+      "no_restrictions_up_to_280cm": true,
+      "very_long_tables_over_280cm": "Use separate long-table price rows/tabs for 300cm+ Fargo tables. Include these in the configurator as a very-long-table category."
+    },
+    "edge_rules": {
+      "all_edges_available_on_all_fargo_dining_table_sizes": true,
+      "all_edges_available_with_extension_leaves": true,
+      "edge_affects_grain_direction_note_only": true
+    },
+    "material_finish_rules": {
+      "ash_available": true,
+      "ash_source_sheet": "FARGO DT & CT  ASH- table tops",
+      "walnut_priced_as_separate_rows": true,
+      "walnut_source_range": "FARGO DT & CT - table tops, cells E17:E33 in source workbook for table tops",
+      "clear_lacquer_surcharge_percent": 10,
+      "black_matt_stained_lacquered_oak_surcharge_percent": 15,
+      "surcharge_applies_to": "table top only, not legs or extension leaves unless explicitly stated elsewhere"
+    }
+  },
+  "fargo_express": {
+    "pricing_model": "matrix_complete",
+    "description": "Separate simplified offer. Express has pre-paired popular options and fixed leg choices. Do not allow the user to choose different legs from standard Fargo.",
+    "benefit": "Faster lead time and better price because options are standardised.",
+    "rule": "Use only combinations/prices listed in Fargo Express source rows."
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "notes": "Use this file as the source of truth for app visuals. Replace/add paths after uploading real images. If a listed image is missing, the app should show a placeholder.",
+  "ranges": {
+    "fargo": [
+      "/assets/ranges/fargo/hero.jpg",
+      "/assets/ranges/fargo/01.jpg",
+      "/assets/ranges/fargo/02.jpg"
+    ],
+    "fargo-express": [
+      "/assets/ranges/fargo-express/hero.jpg",
+      "/assets/ranges/fargo-express/01.jpg",
+      "/assets/ranges/fargo-express/02.jpg"
+    ],
+    "nature-art": [
+      "/assets/ranges/nature-art/hero.jpg",
+      "/assets/ranges/nature-art/01.jpg",
+      "/assets/ranges/nature-art/02.jpg"
+    ],
+    "boston": [
+      "/assets/ranges/boston/hero.jpg",
+      "/assets/ranges/boston/01.jpg",
+      "/assets/ranges/boston/02.jpg"
+    ],
+    "denver": [
+      "/assets/ranges/denver/hero.jpg",
+      "/assets/ranges/denver/01.jpg",
+      "/assets/ranges/denver/02.jpg"
+    ],
+    "korgen": [
+      "/assets/ranges/korgen/hero.jpg",
+      "/assets/ranges/korgen/01.jpg",
+      "/assets/ranges/korgen/02.jpg"
+    ],
+    "nashville": [
+      "/assets/ranges/nashville/hero.jpg",
+      "/assets/ranges/nashville/01.jpg",
+      "/assets/ranges/nashville/02.jpg"
+    ],
+    "ruben": [
+      "/assets/ranges/ruben/hero.jpg",
+      "/assets/ranges/ruben/01.jpg",
+      "/assets/ranges/ruben/02.jpg"
+    ],
+    "verona": [
+      "/assets/ranges/verona/hero.jpg",
+      "/assets/ranges/verona/01.jpg",
+      "/assets/ranges/verona/02.jpg"
+    ],
+    "altea": [
+      "/assets/ranges/altea/hero.jpg",
+      "/assets/ranges/altea/01.jpg",
+      "/assets/ranges/altea/02.jpg"
+    ],
+    "spider": [
+      "/assets/ranges/spider/hero.jpg",
+      "/assets/ranges/spider/01.jpg",
+      "/assets/ranges/spider/02.jpg"
+    ]
+  },
+  "finishes": {
+    "oiled oak": "/assets/finishes/oak-oiled.jpg",
+    "white oiled oak": "/assets/finishes/oak-white-oiled.jpg",
+    "raucher oiled oak / smoked oak": "/assets/finishes/oak-smoked-oiled.jpg",
+    "grey oiled oak": "/assets/finishes/oak-grey-oiled.jpg",
+    "black brown oiled oak": "/assets/finishes/oak-black-brown-oiled.jpg",
+    "lacquered oak": "/assets/finishes/oak-lacquered.jpg",
+    "blonde oiled oak": "/assets/finishes/oak-blonde-oiled.jpg",
+    "black matt stained & lacquered oak": "/assets/finishes/oak-black-matt-stained-lacquered.jpg",
+    "natural oil ash": "/assets/finishes/ash-natural-oil.jpg",
+    "taupe oil ash": "/assets/finishes/ash-taupe-oil.jpg",
+    "charcoal oil ash": "/assets/finishes/ash-charcoal-oil.jpg",
+    "bianco oil ash": "/assets/finishes/ash-bianco-oil.jpg",
+    "oiled walnut": "/assets/finishes/walnut-oiled.jpg",
+    "lacquered walnut": "/assets/finishes/walnut-lacquered.jpg"
+  },
+  "fillers": {
+    "open knots & cracks": "/assets/fillers/open-knots-cracks.jpg",
+    "light brown filler": "/assets/fillers/light-brown-filler.jpg",
+    "dark brown filler": "/assets/fillers/dark-brown-filler.jpg",
+    "black filler": "/assets/fillers/black-filler.jpg",
+    "metal filler": "/assets/fillers/metal-filler.jpg",
+    "crystal filler": "/assets/fillers/crystal-filler.jpg"
+  },
+  "natureArtFillers": {
+    "crystal clear epoxy": "/assets/nature-art-fillers/crystal-clear-epoxy.jpg",
+    "black epoxy": "/assets/nature-art-fillers/black-epoxy.jpg"
+  },
+  "edges": {
+    "F01": "/assets/edges/f01-natural-edge.jpg",
+    "F02": "/assets/edges/f02-straight-edge.jpg",
+    "F03": "/assets/edges/f03-reversed-natural-edge.jpg",
+    "F04": "/assets/edges/f04-chamfered-edge.jpg",
+    "F10": "/assets/edges/f10-bullnose-long-edge.jpg",
+    "F13": "/assets/edges/f13-swiss-edge.jpg",
+    "F15": "/assets/edges/f15-rounded-bullnose.jpg",
+    "F17": "/assets/edges/f17-bullnose-perimeter.jpg"
+  },
+  "gapTypes": {
+    "standard": "/assets/gap-types/standard.jpg",
+    "diagonal 5mm gap": "/assets/gap-types/diagonal-gap.jpg",
+    "vertical 5mm gap": "/assets/gap-types/vertical-gap.jpg"
+  }
+}
